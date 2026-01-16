@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <Platform>AnyCPU</Platform>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>1591</NoWarn> <!-- Suppress missing XML comment warnings for now -->
+  </PropertyGroup>
+</Project>
