@@ -7,7 +7,7 @@
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
                 <!-- Merged dictionaries will go here (Theme, etc) -->
-                <ResourceDictionary Source="Themes/ValidationStyles.xaml"/>
+                <ResourceDictionary Source="Themes/ErrorTemplate.xaml"/>
             </ResourceDictionary.MergedDictionaries>
 
             <converters:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />

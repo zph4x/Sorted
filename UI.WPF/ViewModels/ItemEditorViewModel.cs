@@ -73,7 +73,7 @@ namespace Sorted.UI.WPF.ViewModels
             Validate();
         }
 
-        private void Validate()
+        public new void Validate()
         {
             if (Item == null)
             {

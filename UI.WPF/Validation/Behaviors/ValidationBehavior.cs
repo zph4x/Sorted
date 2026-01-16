@@ -18,13 +18,13 @@ namespace Sorted.UI.WPF.Validation.Behaviors
         protected override void OnAttached()
         {
             base.OnAttached();
-            Validation.AddErrorHandler(AssociatedObject, OnValidationError);
+            System.Windows.Controls.Validation.AddErrorHandler(AssociatedObject, OnValidationError);
         }
 
         protected override void OnDetaching()
         {
             base.OnDetaching();
-            Validation.RemoveErrorHandler(AssociatedObject, OnValidationError);
+            System.Windows.Controls.Validation.RemoveErrorHandler(AssociatedObject, OnValidationError);
         }
 
         private void OnValidationError(object sender, ValidationErrorEventArgs e)
